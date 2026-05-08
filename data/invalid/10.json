@@ -1,0 +1,232 @@
+{
+  "date": null,
+  "products": [
+    {
+      "product": "baguettes",
+      "received": 50,
+      "leftover": 16,
+      "ran_out": false,
+      "ran_out_at": null,
+      "note": "received written as 42 + 8",
+      "refreshi": false
+    },
+    {
+      "product": "levain 450",
+      "received": null,
+      "leftover": 3,
+      "ran_out": false,
+      "ran_out_at": null,
+      "note": "leftover written as 4 then 3",
+      "refreshi": false
+    },
+    {
+      "product": "levain 780",
+      "received": 8,
+      "leftover": 3,
+      "ran_out": false,
+      "ran_out_at": null,
+      "note": "received written as 6 + 2",
+      "refreshi": false
+    },
+    {
+      "product": "levain 1500",
+      "received": null,
+      "leftover": 1,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "croissants",
+      "received": null,
+      "leftover": 3,
+      "ran_out": false,
+      "ran_out_at": null,
+      "note": "leftover shows 35 crossed out then 3",
+      "refreshi": false
+    },
+    {
+      "product": "pain au chocolat",
+      "received": null,
+      "leftover": 3,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "mini croissant",
+      "received": null,
+      "leftover": 13,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "mini choco",
+      "received": null,
+      "leftover": 2,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "pain au raisin",
+      "received": null,
+      "leftover": 8,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "cruffin vanilla",
+      "received": 10,
+      "leftover": 4,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "cruffin choco",
+      "received": 10,
+      "leftover": 3,
+      "ran_out": false,
+      "ran_out_at": null,
+      "note": "received written as 7 + 3",
+      "refreshi": false
+    },
+    {
+      "product": "cruffin praline",
+      "received": 5,
+      "leftover": 1,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "chausson aux pommes",
+      "received": 15,
+      "leftover": 1,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "galette",
+      "received": 7,
+      "leftover": 1,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "small canelé",
+      "received": null,
+      "leftover": 19,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "big canelé",
+      "received": null,
+      "leftover": null,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "brioches 160g",
+      "received": 8,
+      "leftover": 7,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "brioches 700g",
+      "received": 4,
+      "leftover": 2,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "part de flan",
+      "received": 12,
+      "leftover": null,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "slice feta spinash",
+      "received": 6,
+      "leftover": null,
+      "ran_out": true,
+      "ran_out_at": "T13:54:00",
+      "refreshi": false
+    },
+    {
+      "product": "slice lorraine",
+      "received": 12,
+      "leftover": 2,
+      "ran_out": false,
+      "ran_out_at": null,
+      "note": "leftover: 2 slices",
+      "refreshi": false
+    },
+    {
+      "product": "madeleine plain",
+      "received": null,
+      "leftover": 36,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "madeleine vanilla",
+      "received": null,
+      "leftover": 34,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "almond croissant",
+      "received": 2,
+      "leftover": null,
+      "ran_out": true,
+      "ran_out_at": "T09:38:00",
+      "refreshi": false
+    },
+    {
+      "product": "almond choco",
+      "received": 3,
+      "leftover": null,
+      "ran_out": true,
+      "ran_out_at": "T14:06:00",
+      "refreshi": false
+    },
+    {
+      "product": "almond brioche",
+      "received": 3,
+      "leftover": null,
+      "ran_out": true,
+      "ran_out_at": "T15:16:00",
+      "refreshi": false
+    },
+    {
+      "product": "croque monsieur",
+      "received": null,
+      "leftover": null,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    }
+  ],
+  "totals": {
+    "YOCO": "R4761",
+    "CASH": "R960"
+  },
+  "notes": "Sat. Refresh column values noted per row. Brioche Spinach & feta for Sunday 10:00 - Vrashni (082 338 0949)"
+}

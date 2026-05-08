@@ -1,0 +1,184 @@
+{
+  "date": null,
+  "products": [
+    {
+      "product": "baguettes",
+      "received": 114,
+      "leftover": 9,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "plain madeleine",
+      "received": 50,
+      "leftover": 0,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "vanilla madeleine",
+      "received": 55,
+      "leftover": null,
+      "ran_out": true,
+      "ran_out_at": "T17:30:00",
+      "refreshi": false
+    },
+    {
+      "product": "raisins",
+      "received": 15,
+      "leftover": 0,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "pomme",
+      "received": 14,
+      "leftover": null,
+      "ran_out": true,
+      "ran_out_at": "T16:33:00",
+      "refreshi": false
+    },
+    {
+      "product": "galette",
+      "received": 10,
+      "leftover": 0,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "canele",
+      "received": 32,
+      "leftover": 2,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "large brioche",
+      "received": 4,
+      "leftover": 1,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "small brioche",
+      "received": 8,
+      "leftover": 3,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "choco",
+      "received": 23,
+      "leftover": 0,
+      "ran_out": false,
+      "ran_out_at": null,
+      "note": "23-4 is damaged",
+      "refreshi": false
+    },
+    {
+      "product": "croissants",
+      "received": 30,
+      "leftover": 3,
+      "ran_out": false,
+      "ran_out_at": null,
+      "note": "30+3 damaged, 30-3",
+      "refreshi": false
+    },
+    {
+      "product": "levain s",
+      "received": 6,
+      "leftover": 2,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "levain l",
+      "received": 1,
+      "leftover": 0,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "levain m",
+      "received": 10,
+      "leftover": 3,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "cruffin v",
+      "received": 6,
+      "leftover": 0,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "cruffin c",
+      "received": 4,
+      "leftover": null,
+      "ran_out": true,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "cruffin p",
+      "received": 4,
+      "leftover": null,
+      "ran_out": true,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "quiche spinach",
+      "received": null,
+      "leftover": 1,
+      "ran_out": false,
+      "ran_out_at": null,
+      "note": "1 whole spinach + 2 slices",
+      "refreshi": false
+    },
+    {
+      "product": "quiche lorraine",
+      "received": null,
+      "leftover": 2,
+      "ran_out": false,
+      "ran_out_at": null,
+      "note": "1 whole lorraine + 3 slices",
+      "refreshi": false
+    },
+    {
+      "product": "flan",
+      "received": null,
+      "leftover": 0,
+      "ran_out": false,
+      "ran_out_at": null,
+      "note": "5 slices",
+      "refreshi": false
+    },
+    {
+      "product": "almond pastry",
+      "received": null,
+      "leftover": 1,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    }
+  ],
+  "totals": {
+    "YOCO": "R8347",
+    "CASH": "R1040",
+    "Uber": "R40"
+  },
+  "notes": "Friday"
+}

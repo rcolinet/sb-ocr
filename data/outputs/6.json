@@ -1,0 +1,38 @@
+{
+  "date": "2024-04-26",
+  "products": [
+    {"product": "baguettes",           "received": 52,   "leftover": null, "ran_out": true,  "ran_out_at": "2024-04-26T17:18:00", "refreshi": false},
+    {"product": "levain 450",          "received": 9,    "leftover": 6,    "ran_out": false, "ran_out_at": null, "refreshi": false, "note": "8+1; incl PB"},
+    {"product": "levain 780",          "received": 9,    "leftover": 7,    "ran_out": false, "ran_out_at": null, "refreshi": false},
+    {"product": "levain 1500",         "received": 1,    "leftover": null, "ran_out": true,  "ran_out_at": "2024-04-26T10:19:00", "refreshi": false},
+    {"product": "croissants",          "received": 33,   "leftover": 2,    "ran_out": false, "ran_out_at": null, "refreshi": false},
+    {"product": "pain au chocolat",    "received": 28,   "leftover": null, "ran_out": true,  "ran_out_at": "2024-04-26T15:56:00", "refreshi": false},
+    {"product": "mini croissant",      "received": 20,   "leftover": 1,    "ran_out": false, "ran_out_at": null, "refreshi": false},
+    {"product": "mini choco",          "received": 20,   "leftover": null, "ran_out": true,  "ran_out_at": "2024-04-26T10:21:00", "refreshi": false},
+    {"product": "pain au raisin",      "received": 16,   "leftover": 10,   "ran_out": false, "ran_out_at": null, "refreshi": false},
+    {"product": "cruffin vanilla",     "received": 9,    "leftover": 0,    "ran_out": false, "ran_out_at": null, "refreshi": false},
+    {"product": "cruffin choco",       "received": 7,    "leftover": 0,    "ran_out": false, "ran_out_at": null, "refreshi": true},
+    {"product": "cruffin praline",     "received": 4,    "leftover": 0,    "ran_out": false, "ran_out_at": null, "refreshi": false},
+    {"product": "chausson aux pommes", "received": 16,   "leftover": null, "ran_out": true,  "ran_out_at": "2024-04-26T16:02:00", "refreshi": false},
+    {"product": "galette",             "received": 11,   "leftover": 4,    "ran_out": false, "ran_out_at": null, "refreshi": false},
+    {"product": "small canelé",        "received": 54,   "leftover": 1,    "ran_out": false, "ran_out_at": null, "refreshi": false},
+    {"product": "big canelé",          "received": null, "leftover": 0,    "ran_out": false, "ran_out_at": null, "refreshi": false},
+    {"product": "brioches 160g",       "received": 10,   "leftover": 5,    "ran_out": false, "ran_out_at": null, "refreshi": false},
+    {"product": "brioches 700g",       "received": 8,    "leftover": 4,    "ran_out": false, "ran_out_at": null, "refreshi": false, "note": "6 packed"},
+    {"product": "part de flan",        "received": 12,   "leftover": 0,    "ran_out": false, "ran_out_at": null, "refreshi": true},
+    {"product": "slice feta spinash",  "received": 10,   "leftover": null, "ran_out": true,  "ran_out_at": "2024-04-26T15:56:00", "refreshi": false},
+    {"product": "slice lorraine",      "received": 11,   "leftover": 1,    "ran_out": false, "ran_out_at": null, "refreshi": false},
+    {"product": "madeleine plain",     "received": 65,   "leftover": null, "ran_out": true,  "ran_out_at": "2024-04-26T15:48:00", "refreshi": false},
+    {"product": "madeleine vanilla",   "received": 80,   "leftover": 16,   "ran_out": false, "ran_out_at": null, "refreshi": false, "note": "54 packed"},
+    {"product": "almond croissant",    "received": 3,    "leftover": 0,    "ran_out": false, "ran_out_at": null, "refreshi": false},
+    {"product": "almond choco",        "received": 2,    "leftover": 0,    "ran_out": false, "ran_out_at": null, "refreshi": false},
+    {"product": "almond brioche",      "received": 2,    "leftover": 0,    "ran_out": false, "ran_out_at": null, "refreshi": true},
+    {"product": "croque monsieur",     "received": null, "leftover": null, "ran_out": false, "ran_out_at": null, "refreshi": false},
+    {"product": "mini almond",         "received": null, "leftover": null, "ran_out": false, "ran_out_at": null, "refreshi": false, "note": "3 brio, 3 croissant"}
+  ],
+  "totals": {
+    "YOCO": "R9654",
+    "CASH": "R825"
+  },
+  "notes": "orders: wesky eggless; Luigi: 8 pain choc, 10 croissant, 8 canele, 4 cruffin; 14:05"
+}

@@ -1,0 +1,227 @@
+{
+  "date": "2026-05-01",
+  "products": [
+    {
+      "product": "baguettes",
+      "received": 41,
+      "leftover": 13,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "levain 450",
+      "received": 8,
+      "leftover": 2,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "levain 780",
+      "received": 8,
+      "leftover": 3,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "levain 1500",
+      "received": 1,
+      "leftover": null,
+      "ran_out": true,
+      "ran_out_at": "2026-05-01T10:56:00",
+      "refreshi": false
+    },
+    {
+      "product": "croissants",
+      "received": 29,
+      "leftover": 2,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "pain au chocolat",
+      "received": 22,
+      "leftover": null,
+      "ran_out": true,
+      "ran_out_at": "2026-05-01T11:08:00",
+      "refreshi": false
+    },
+    {
+      "product": "mini croissant",
+      "received": 36,
+      "leftover": 6,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false,
+      "note": "-15 order"
+    },
+    {
+      "product": "mini choco",
+      "received": 20,
+      "leftover": 1,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "pain au raisin",
+      "received": 14,
+      "leftover": 0,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": true
+    },
+    {
+      "product": "cruffin vanilla",
+      "received": 9,
+      "leftover": 0,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": true
+    },
+    {
+      "product": "cruffin choco",
+      "received": 7,
+      "leftover": 3,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "cruffin praline",
+      "received": 4,
+      "leftover": 1,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "chausson aux pommes",
+      "received": 12,
+      "leftover": 0,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": true
+    },
+    {
+      "product": "galette",
+      "received": 7,
+      "leftover": 3,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "small canelé",
+      "received": 50,
+      "leftover": 14,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "big canelé",
+      "received": null,
+      "leftover": null,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "brioches 160g",
+      "received": 8,
+      "leftover": 0,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": true
+    },
+    {
+      "product": "brioches 700g",
+      "received": 4,
+      "leftover": 1,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "part de flan",
+      "received": 12,
+      "leftover": 0,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": true
+    },
+    {
+      "product": "slice feta spinash",
+      "received": 6,
+      "leftover": null,
+      "ran_out": true,
+      "ran_out_at": "2026-05-01T16:51:00",
+      "refreshi": false
+    },
+    {
+      "product": "slice lorraine",
+      "received": 6,
+      "leftover": 2,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "madeleine plain",
+      "received": 42,
+      "leftover": 11,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "madeleine vanilla",
+      "received": 70,
+      "leftover": 5,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "almond croissant",
+      "received": 3,
+      "leftover": 1,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "almond choco",
+      "received": 2,
+      "leftover": 1,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": false
+    },
+    {
+      "product": "almond brioche",
+      "received": 2,
+      "leftover": null,
+      "ran_out": true,
+      "ran_out_at": "2026-05-01T16:51:00",
+      "refreshi": false
+    },
+    {
+      "product": "almond minis",
+      "received": 4,
+      "leftover": 0,
+      "ran_out": false,
+      "ran_out_at": null,
+      "refreshi": true,
+      "note": "4 testers; replaces croque monsieur"
+    }
+  ],
+  "totals": {
+    "YOCO": "R7432",
+    "CASH": "R1009"
+  }
+}
